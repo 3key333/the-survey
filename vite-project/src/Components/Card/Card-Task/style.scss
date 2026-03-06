@@ -1,0 +1,14 @@
+@use '../../../Styles/mixins.scss';
+@use '../../../Styles/variables.scss';
+
+.task-info{
+    @include mixins.MIXIN_task-info
+}
+
+.ACTIVE_button{
+    background-color: variables.$main-green-bg_color;
+}
+
+.DEFAULT_button{
+    background-color: #fff;
+}

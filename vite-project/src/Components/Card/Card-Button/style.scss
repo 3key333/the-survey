@@ -1,0 +1,9 @@
+@use '../../../Styles/mixins.scss'; 
+
+.btn-next{
+    @include mixins.MIXIN_btn-next
+}
+
+.btn-line{
+    @include mixins.MIXIN_btn-line
+}

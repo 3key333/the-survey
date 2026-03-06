@@ -1,0 +1,28 @@
+@use '../../../Styles/mixins.scss'; 
+@use '../../../Styles/variables.scss';
+
+.active-line-container{
+
+    display: flex;
+    justify-content: space-around;
+
+    .first-active-line{
+       @include mixins.MIXIN_active-line
+    }
+
+    .second-active-line{
+        @include mixins.MIXIN_active-line
+    }
+}
+
+
+.ACTIVE_line{
+    margin-top: 20px;
+
+    height: 5px;
+    width: 200px;
+
+    background-color: variables.$main-green-bg_color !important;
+
+    border-radius: 3px;
+}

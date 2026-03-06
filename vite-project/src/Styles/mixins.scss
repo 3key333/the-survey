@@ -1,0 +1,53 @@
+@use './variables.scss';
+
+//Card-Button
+@mixin MIXIN_btn-next {
+    height: 50px;
+    width: 100px;
+
+    margin-top: 10px;
+
+    background-color: variables.$main-green-bg_color;
+
+    border: 0.5px solid black;
+}
+
+@mixin MIXIN_btn-line{
+    display: flex;
+    justify-content: center;
+}
+
+
+//Card-Active-Line
+@mixin MIXIN_active-line{
+    margin-top: 20px;
+
+    height: 5px;
+    width: 200px;
+
+    background-color: variables.$main-gray-color;
+
+    border-radius: 3px;
+}
+
+
+
+
+//Card-Task
+@mixin MIXIN_task-info{
+    display: flex;
+    align-items: center;
+
+    margin-left: 50px;
+    margin-top: 20px;
+
+    & > .task-agree-btn{
+        margin-right: 10px;
+        width: 20px;
+        // background-color: #fff;
+    }
+
+    & > .task-text{
+        font-weight: 600;
+    }
+}
